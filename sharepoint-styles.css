@@ -1,0 +1,111 @@
+/* Styles for SharePoint download button - Hero Button Style with Gradient */
+
+/* Ensure button container is visible */
+#transcript-download-item {
+  display: inline-block !important;
+  visibility: inherit !important;
+  pointer-events: auto !important;
+  margin: 0 8px 0 0 !important;
+}
+
+#transcript-download-btn {
+  /* Layout */
+  display: flex !important;
+  align-items: center !important;
+  position: relative !important;
+  white-space: nowrap !important;
+
+  /* Size */
+  height: 36px !important;
+  max-width: 163px !important;
+  padding: 0 16px 0 11px !important;
+
+  /* Shape */
+  border-radius: 4px !important;
+  border: none !important;
+  border-style: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+
+  /* Typography */
+  font-family:
+    "Segoe UI Web (West European)",
+    -apple-system,
+    BlinkMacSystemFont,
+    Roboto,
+    "Helvetica Neue",
+    sans-serif !important;
+  -webkit-font-smoothing: antialiased !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+
+  /* Colors - Hero Button with Gradient */
+  color: #ffffff !important;
+  background: linear-gradient(
+    128.84deg,
+    #0f6cbd 20.46%,
+    #3c45ab 72.3%
+  ) !important;
+
+  /* Interaction */
+  cursor: pointer !important;
+  user-select: none !important;
+  outline: transparent !important;
+  transition: background 0.1s ease !important;
+}
+
+/* Hover state */
+#transcript-download-btn:hover {
+  background: linear-gradient(
+    128.84deg,
+    #025caa 20.46%,
+    #222b91 72.3%
+  ) !important;
+  color: #ffffff !important;
+}
+
+/* Active/Pressed state */
+#transcript-download-btn:active {
+  background: linear-gradient(
+    128.84deg,
+    #015196 20.46%,
+    #141c7a 72.3%
+  ) !important;
+  color: #ffffff !important;
+}
+
+/* Disabled state */
+#transcript-download-btn:disabled {
+  background: rgba(37, 36, 35, 1) !important;
+  color: rgba(96, 94, 92, 1) !important;
+  cursor: not-allowed !important;
+}
+
+/* Icon styling - ensure icon is visible */
+#transcript-download-btn .ms-Icon {
+  color: inherit !important;
+  font-size: 16px !important;
+  margin-right: 6px !important;
+}
+
+/* Flex container */
+#transcript-download-btn .ms-Button-flexContainer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 100% !important;
+  gap: 6px !important;
+}
+
+/* Spinner animation for loading state */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Made with Bob */
