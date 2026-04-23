@@ -8,13 +8,17 @@ When you watch a Teams meeting recording on SharePoint, this extension adds a "D
 
 ## How to install
 
-1. Download this folder to your computer
+1. Download or clone this repository
 
-2. Open Chrome and type `chrome://extensions/` in the address bar
+   ```bash
+   git clone https://github.com/vimalav/get-transcript.git
+   ```
+
+2. Open Chrome and go to `chrome://extensions/`
 
 3. Turn on "Developer mode" (switch in top right corner)
 
-4. Click "Load unpacked" and choose this folder
+4. Click "Load unpacked" and select the downloaded folder
 
 5. Done! The extension is now installed
 

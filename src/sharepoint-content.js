@@ -14,7 +14,7 @@ function ensureBridgeLoaded() {
 
   const script = document.createElement("script");
   script.id = "transcript-page-bridge";
-  script.src = chrome.runtime.getURL("page-bridge.js");
+  script.src = chrome.runtime.getURL("src/page-bridge.js");
   (document.head || document.documentElement).appendChild(script);
   console.log("✅ Page bridge script injected");
 }

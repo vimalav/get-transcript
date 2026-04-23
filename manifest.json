@@ -5,32 +5,22 @@
   "description": "Download Microsoft Teams meeting transcripts in Markdown format",
   "permissions": ["activeTab", "storage", "downloads"],
   "host_permissions": [
-    "https://teams.microsoft.com/*",
-    "https://*.teams.microsoft.com/*",
     "https://*.sharepoint.com/*",
     "https://sharepoint.com/*"
   ],
   "background": {
-    "service_worker": "background.js"
+    "service_worker": "src/background.js"
   },
   "content_scripts": [
     {
-      "matches": [
-        "https://teams.microsoft.com/*",
-        "https://*.teams.microsoft.com/*"
-      ],
-      "js": ["content.js"],
-      "run_at": "document_idle"
-    },
-    {
       "matches": ["https://*.sharepoint.com/*"],
-      "js": ["sharepoint-content.js"],
-      "css": ["sharepoint-styles.css"],
+      "js": ["src/sharepoint-content.js"],
+      "css": ["ui/sharepoint-styles.css"],
       "run_at": "document_idle"
     }
   ],
   "action": {
-    "default_popup": "popup.html",
+    "default_popup": "ui/popup.html",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",
@@ -44,7 +34,7 @@
   },
   "web_accessible_resources": [
     {
-      "resources": ["page-bridge.js"],
+      "resources": ["src/page-bridge.js"],
       "matches": ["https://*.sharepoint.com/*"]
     }
   ]
